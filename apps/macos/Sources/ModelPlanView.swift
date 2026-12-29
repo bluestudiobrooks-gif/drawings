@@ -287,7 +287,7 @@ final class ModelPlanNSView: NSView {
             refreshSnap(at: p); needsDisplay = true
         } else {
             let delta = event.hasPreciseScrollingDeltas ? event.scrollingDeltaY * 0.01 : event.scrollingDeltaY * 0.1
-            zoom(by: exp(delta), at: p)
+            zoom(by: CoreGraphics.exp(delta), at: p)
         }
     }
     override func magnify(with event: NSEvent) { zoom(by: 1 + event.magnification, at: convert(event.locationInWindow, from: nil)) }
