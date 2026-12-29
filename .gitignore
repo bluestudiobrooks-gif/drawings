@@ -1,0 +1,16 @@
+.DS_Store
+.build/
+artifacts/
+*.xcuserstate
+
+# Bibliotecas locales: contienen los planos de cada usuario
+*-data/
+
+# Planos y modelos: no se suben por accidente
+*.pdf
+*.dwg
+*.dxf
+*.rvt
+*.ifc
+*.solids.json
+.env*
